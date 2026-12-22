@@ -1,3 +1,6 @@
+# réalisé par :
+_ouslimani djamila 
+_senani mouni
 # Physique statistique : ensemble canonique
 
 Projet de physique statistique (L3 Physique fondamentale, USTHB), écrit en Python avec une approche orientée objet.
